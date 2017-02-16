@@ -14,7 +14,9 @@ To see how ffwdme.js works, we will start the simulator on the __Routing__ tab i
 
 ![](https://i.imgur.com/NPjvQOT.png)
 
-Clicking __2__ will start a formerly recorded route, in this case in Germany and will simulate the movement in your browser. The green arrow (representing your location) will start to move and rotate.
+First, click __1__ to preload a fixture pair: A previously recorded geotrack that we can replay (GeoProvider) and a route that we want to drive.
+
+Clicking __2__ will start to replay a previously recorded geotrack, in this case in Germany, and will simulate the movement in your browser. The green arrow (representing your location) will start to move and rotate.
 
 By clicking __3__ you advise ffwdme.js to calculate a route from the start coordinates to the destination. It will do this using an external routing service. The route will be drawn on the map, the arrow will now move along the route.
 
